@@ -1,0 +1,366 @@
+<html lang="en">
+<head>
+    <meta http-equiv="content-type" content="text/html;charset=utf-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube TV Support | Get Help with Your Streaming</title>
+    <meta name="description" content="Official YouTube TV support. Get help with setup, troubleshooting, billing, and streaming issues. Expert support available 24/7 for all YouTube TV users.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #ffffff;
+        }
+        .header {
+            background: #ffffff;
+            border-bottom: 1px solid #e1e5e9;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .youtube-logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #FF0000;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+        .header-phone {
+            background: #FF0000;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .header-phone:hover { transform: translateY(-1px); }
+        .breadcrumb {
+            background: #f7f8fa;
+            padding: 12px 0;
+            border-bottom: 1px solid #e1e5e9;
+        }
+        .breadcrumb-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .breadcrumb-text { font-size: 14px; color: #6b7280; }
+        .breadcrumb-link { color: #FF0000; text-decoration: none; }
+        .breadcrumb-link:hover { text-decoration: underline; }
+        .hero-section {
+            background: linear-gradient(135deg, #FF0000 0%, #cc0000 100%);
+            color: white;
+            padding: 48px 0;
+            text-align: center;
+        }
+        .hero-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .hero-title {
+            font-size: 42px; font-weight: 700; margin-bottom: 16px; line-height: 1.2;
+        }
+        .hero-subtitle {
+            font-size: 18px; margin-bottom: 32px; opacity: 0.9;
+            max-width: 600px; margin-left: auto; margin-right: auto;
+        }
+        .hero-cta {
+            background: #ffffff; color: #FF0000;
+            padding: 16px 32px; border-radius: 50px;
+            text-decoration: none; font-weight: 600; font-size: 16px;
+            display: inline-flex; align-items: center; gap: 8px;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .hero-cta:hover { transform: translateY(-2px); }
+        .support-info {
+            background: #fff5f5;
+            padding: 24px 0;
+            border-bottom: 1px solid #e1e5e9;
+        }
+        .support-container {
+            max-width: 1200px; margin: 0 auto; padding: 0 24px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px; text-align: center;
+        }
+        .support-item { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+        .support-icon {
+            width: 48px; height: 48px; background: #FF0000;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 20px; color: white;
+        }
+        .support-text { font-weight: 600; color: #1f2937; }
+        .main-content { max-width: 1200px; margin: 0 auto; padding: 48px 24px; }
+        .content-header { text-align: center; margin-bottom: 48px; }
+        .content-title { font-size: 32px; font-weight: 700; margin-bottom: 16px; }
+        .content-subtitle { font-size: 16px; color: #6b7280; max-width: 600px; margin: 0 auto; }
+        .help-categories {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px; margin-bottom: 48px;
+        }
+        .help-card {
+            background: #ffffff; border: 1px solid #e1e5e9;
+            border-radius: 20px; padding: 24px;
+            transition: all 0.2s ease; cursor: pointer;
+        }
+        .help-card:hover { border-color: #FF0000; transform: translateY(-2px); }
+        .help-card-icon {
+            width: 56px; height: 56px; background: #ffe6e6;
+            border-radius: 50px; display: flex; align-items: center; justify-content: center;
+            font-size: 24px; margin-bottom: 16px; color: #FF0000;
+        }
+        .help-card-title { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+        .help-card-desc { font-size: 14px; color: #6b7280; line-height: 1.5; }
+        .emergency-support {
+            background: #fef2f2; border: 1px solid #fecaca;
+            border-radius: 20px; padding: 32px; text-align: center; margin-bottom: 48px;
+        }
+        .emergency-title { font-size: 24px; font-weight: 700; color: #dc2626; margin-bottom: 8px; }
+        .emergency-text { font-size: 16px; color: #7f1d1d; margin-bottom: 24px; }
+        .emergency-phone { font-size: 24px; font-weight: 700; color: #dc2626; margin-bottom: 16px; }
+        .emergency-cta {
+            background: #dc2626; color: white;
+            padding: 16px 32px; border-radius: 50px; text-decoration: none;
+            font-weight: 600; display: inline-flex; align-items: center; gap: 8px;
+        }
+        .emergency-cta:hover { background: #b91c1c; }
+        .contact-section { background: #f7f8fa; padding: 48px 0; }
+        .contact-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; text-align: center; }
+        .contact-title { font-size: 28px; font-weight: 700; margin-bottom: 16px; }
+        .contact-text { font-size: 16px; color: #6b7280; margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+        .contact-methods { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+        .contact-method {
+            background: white; border: 1px solid #e1e5e9;
+            border-radius: 20px; padding: 24px; text-align: center;
+        }
+        .contact-method-icon {
+            width: 56px; height: 56px; background: #FF0000;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 24px; color: white; margin: 0 auto 16px;
+        }
+        .contact-method-title { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+        .contact-method-desc { font-size: 14px; color: #6b7280; margin-bottom: 16px; }
+        .contact-method-cta {
+            background: #FF0000; color: white;
+            padding: 12px 24px; border-radius: 6px; text-decoration: none;
+            font-weight: 600; font-size: 14px; display: inline-block;
+        }
+        .contact-method-cta:hover { background: #cc0000; }
+        .footer {
+            background: #1f2937; color: white; padding: 32px 0 24px;
+        }
+        .footer-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .footer-content {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 32px; margin-bottom: 32px;
+        }
+        .footer-section h3 { font-size: 16px; font-weight: 600; margin-bottom: 16px; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 8px; }
+        .footer-links a {
+            color: #9ca3af; text-decoration: none; font-size: 14px;
+        }
+        .footer-links a:hover { color: white; }
+        .footer-bottom {
+            border-top: 1px solid #374151; padding-top: 24px;
+            display: flex; justify-content: space-between; align-items: center;
+            flex-wrap: wrap; gap: 16px;
+        }
+        .footer-copy { font-size: 14px; color: #9ca3af; }
+        .footer-legal { display: flex; gap: 24px; flex-wrap: wrap; }
+        .footer-legal a { color: #9ca3af; font-size: 14px; text-decoration: none; }
+        .footer-legal a:hover { color: white; }
+        .sticky-support {
+            position: fixed; bottom: 24px; right: 24px;
+            background: #FF0000; color: white;
+            padding: 16px 20px; border-radius: 50px; text-decoration: none;
+            font-weight: 600; box-shadow: 0 4px 20px rgba(102, 45, 145, 0.3);
+            z-index: 1000; display: flex; align-items: center; gap: 8px;
+        }
+        .sticky-support:hover { transform: translateY(-2px); }
+        @media (max-width: 768px) {
+            .header-container { flex-direction: column; gap: 16px; text-align: center; }
+            .hero-title { font-size: 32px; }
+            .hero-subtitle { font-size: 16px; }
+            .main-content { padding: 32px 16px; }
+            .help-categories { grid-template-columns: 1fr; }
+            .contact-methods { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+            .sticky-support { bottom: 16px; right: 16px; padding: 12px 16px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="youtube-logo">YouTube TV</a>
+            <a href="tel:+18664504049" class="header-phone">📞 Call Support: +1-866-450-4049</a>
+        </div>
+    </header>
+
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <span class="breadcrumb-text">
+                <a href="#" class="breadcrumb-link">Home</a> &gt; 
+                <a href="#" class="breadcrumb-link">Support</a> &gt; 
+                Get Help
+            </span>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <h1 class="hero-title">Get help with YouTube TV</h1>
+            <p class="hero-subtitle">Having trouble streaming, logging in, or managing your YouTube TV subscription? Here’s how to quickly contact YouTube TV Support.</p>
+            <a href="tel:+18664504049" class="hero-cta">📞 +1-866-450-4049</a>
+        </div>
+    </section>
+
+    <section class="support-info">
+        <div class="support-container">
+            <div class="support-item"><div class="support-icon">⏰</div><span class="support-text">24/7 Support</span></div>
+            <div class="support-item"><div class="support-icon">🎥</div><span class="support-text">Streaming Experts</span></div>
+            <div class="support-item"><div class="support-icon">⚡</div><span class="support-text">Quick Fixes</span></div>
+            <div class="support-item"><div class="support-icon">📞</div><span class="support-text">Phone Support</span></div>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h2 class="content-title">Why Contact YouTube TV Support?</h2>
+            <p class="content-subtitle">We’re here 24/7 to assist with common streaming, billing, and account issues.</p>
+        </div>
+
+        <div class="help-categories">
+            <div class="help-card">
+                <div class="help-card-icon">📺</div>
+                <h3 class="help-card-title">Streaming issues</h3>
+                <p class="help-card-desc">Fix buffering, lagging, or playback errors.</p>
+            </div>
+            <div class="help-card">
+                <div class="help-card-icon">🔑</div>
+                <h3 class="help-card-title">Login problems</h3>
+                <p class="help-card-desc">Recover your account or reset your password.</p>
+            </div>
+            <div class="help-card">
+                <div class="help-card-icon">💳</div>
+                <h3 class="help-card-title">Billing & subscription</h3>
+                <p class="help-card-desc">Get help with payment issues or plan changes.</p>
+            </div>
+            <div class="help-card">
+                <div class="help-card-icon">📡</div>
+                <h3 class="help-card-title">Device setup</h3>
+                <p class="help-card-desc">Connect YouTube TV on smart TVs, Roku, Firestick, and more.</p>
+            </div>
+            <div class="help-card">
+                <div class="help-card-icon">🔔</div>
+                <h3 class="help-card-title">Channel availability</h3>
+                <p class="help-card-desc">Check what channels are included in your region.</p>
+            </div>
+            <div class="help-card">
+                <div class="help-card-icon">⚙️</div>
+                <h3 class="help-card-title">Advanced support</h3>
+                <p class="help-card-desc">For technical issues beyond common troubleshooting.</p>
+            </div>
+        </div>
+
+        <div class="emergency-support">
+            <h3 class="emergency-title">Need urgent help?</h3>
+            <p class="emergency-text">If your YouTube TV isn’t working and you need immediate support, call us now.</p>
+            <div class="emergency-phone">+1-866-450-4049</div>
+            <a href="tel:+18664504049" class="emergency-cta">🚨 Call Emergency Support</a>
+        </div>
+    </main>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <h2 class="contact-title">Fastest Ways to Get Help</h2>
+            <p class="contact-text">For quick support, we recommend calling YouTube TV directly.</p>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <div class="contact-method-icon">📞</div>
+                    <h3 class="contact-method-title">Phone Support</h3>
+                    <p class="contact-method-desc">Speak directly with a YouTube TV specialist.</p>
+                    <a href="tel:+18664504049" class="contact-method-cta">Call +1-866-450-4049</a>
+                </div>
+                <div class="contact-method">
+                    <div class="contact-method-icon">💬</div>
+                    <h3 class="contact-method-title">Live Chat</h3>
+                    <p class="contact-method-desc">Chat online with our support team.</p>
+                    <a href="tel:+18664504049" class="contact-method-cta">Start Chat</a>
+                </div>
+                <div class="contact-method">
+                    <div class="contact-method-icon">📧</div>
+                    <h3 class="contact-method-title">Email Support</h3>
+                    <p class="contact-method-desc">Send us your questions by email.</p>
+                    <a href="tel:+18664504049" class="contact-method-cta">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Get Started</a></li>
+                        <li><a href="#">Setup Guide</a></li>
+                        <li><a href="#">Troubleshooting</a></li>
+                        <li><a href="#">User Guides</a></li>
+                        <li><a href="#">Account Help</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Account</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Payment Methods</a></li>
+                        <li><a href="#">Subscriptions</a></li>
+                        <li><a href="#">Billing Help</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Streaming</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">TV Channels</a></li>
+                        <li><a href="#">DVR Support</a></li>
+                        <li><a href="#">Devices</a></li>
+                        <li><a href="#">Plans & Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+18664504049">📞 +1-866-450-4049</a></li>
+                        <li><a href="#">Live Chat</a></li>
+                        <li><a href="#">Email Support</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">© 2025 YouTube TV. All rights reserved.</div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="tel:+18664504049" class="sticky-support">📞 Call Support</a>
+</body>
+</html>
